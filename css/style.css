@@ -1,0 +1,63 @@
+    .imagen_barbero {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .luz {
+      border: none;
+      font-weight: bold;
+    }
+
+    .fondo_oscuro{
+        background-color: rgb(27, 27, 27);
+        
+    }
+
+    #hero{
+       background-color: rgb(27, 27, 27);
+    }
+
+     .Izquierda {
+      background-color: #1d1d1d;
+      color: white;
+      padding: 60px;
+    }
+
+     .imagen_barbera{
+      width: 650px;  height: 500px;
+     }
+    
+.footer{
+  background-color: black;
+  padding-top: 50px;
+  padding-bottom: 50px;
+        }
+
+.color_blanco{
+  color: aliceblue;
+}
+
+.texto{
+  padding-top: 130px;
+}
+
+.SEPARACION{
+  padding-top: 50px;
+}
+
+.color_negro{
+  color: black;
+}
+
+.bg_color{
+  background-color: bisque;
+}
+
+.Secciones{
+  padding-top: 50px;
+}
+
+
+.iconos{
+  padding-right: 30px;
+}
